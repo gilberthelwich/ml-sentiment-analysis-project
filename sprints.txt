@@ -15,7 +15,7 @@ Zobowiązanie zespołu na następny sprint: Perceptron
 
 
 
-=== Sprint 17112026–21112026 ===
+=== Sprint 16112026–23112026 ===
 Zobowiązanie z poprzedniego sprintu: Perceptron
 
 Dawid Ślusarczyk
@@ -49,3 +49,20 @@ W następnym tygodniu zrobię: przygotowanie metody punktu odniesienia jako pros
 
 Blokuje nas: ---
 Zobowiązanie zespołu na następny sprint: Prosta metoda odniesienia słów kluczowych.
+
+
+
+
+=== Sprint 23112026–30112026 ===
+Zobowiązanie z poprzedniego sprintu: Perceptron
+
+Dawid Ślusarczyk
+Zrobiłem: baseline, czyli punkt odniesienia jako prosta lista słów kluczowych: ręcznie spisane polskie słowa pozytywne („świetny”, „znakomity”…) i negatywne („nuda”, „rozczarowanie”…) razem z ich najczęstszymi odmianami („świetny”, „świetna”, „świetne”). System liczy, których słów jest w recenzji więcej, i według tego przypisuje etykietę. Przy remisie wybiera najczęstszą klasę. Listę piszemy, zanim zajrzymy do części testowej.
+W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do działającej aplikacji.
+
+Gilbert Helwich
+Zrobiłem: Zmieniłem dataset z polskiego zbioru na angielski. Nowy dataset ma recenzje znacznie lepszej jakości - są różnej długości i różnego stylu. Jest ich więcej i pozwalają lepiej wyuczyć perceptron. Poprzedni zbiór miał opinie o długości średnio ~500 słow, które często bardziej przypominały opis filmu niż opinie z sentymentem.
+W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do działającej aplikacji.
+
+Blokuje nas: ---
+Zobowiązanie zespołu na następny sprint: Wstępny szkielet działającej aplikacji.
