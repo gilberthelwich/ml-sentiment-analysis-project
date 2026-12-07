@@ -1,25 +1,25 @@
 import re
 import pandas as pd
 
-# 1. Load the dataset (e.g., from 04_VALIDATION or 01_RAW/filmwebplus)
+# 1. Load the dataset (e.g., from 04_VALIDATION or 01_RAW/imdb)
 df = pd.read_csv("./data/04_VALIDATION/data.csv", encoding="utf-8-sig")
 
 # Remove unnecessary index columns (e.g., ,Unnamed: 0)
 df = df.loc[:, ~df.columns.str.contains("^Unnamed")]
 
-# 2. Keyword dictionaries (word stems for Polish movie reviews)
+# 2. Keyword dictionaries (word stems and phrases for English movie reviews)
 positive_words = [
-    r"świetn\w*", r"dobr\w*", r"rewelacyjn\w*", r"genialn\w*", r"arcydzieł\w*",
-    r"polecam", r"wciągając\w*", r"klimatyczn\w*", r"wzruszając\w*", r"zabawn\w*",
-    r"super", r"doskonał\w*", r"wybitn\w*", r"majstersztyk\w*", r"warto",
-    r"piękn\w*", r"mistrzowsk\w*", r"zachwycając\w*", r"poruszając\w*", r"ciekaw\w*"
+    r"great\w*", r"good", r"amazing\w*", r"brilliant\w*", r"masterpiece\w*",
+    r"recommend\w*", r"engaging", r"gripping", r"atmospheric", r"moving",
+    r"touching", r"funny", r"hilarious", r"superb\w*", r"excellent\w*",
+    r"outstanding", r"worth watching", r"beautiful\w*", r"stunning\w*", r"interesting\w*"
 ]
 
 negative_words = [
-    r"słab\w*", r"nudn\w*", r"beznadziejn\w*", r"tragiczn\w*", r"gniot\w*",
-    r"dno", r"rozczarowani\w*", r"strata czasu", r"kiepsk\w*", r"okropn\w*",
-    r"koszmar\w*", r"żenując\w*", r"przewidywaln\w*", r"sztuczn\w*", r"fataln\w*",
-    r"nie polecam", r"szmir\w*", r"badziew\w*", r"nużąc\w*", r"płytk\w*"
+    r"weak\w*", r"boring", r"bored", r"hopeless\w*", r"tragic\w*",
+    r"trash", r"garbage", r"disappoint\w*", r"waste of time", r"poor\w*",
+    r"terrible\w*", r"awful\w*", r"nightmare\w*", r"cring\w*", r"predictable",
+    r"artificial\w*", r"fake", r"not recommend\w*", r"dull", r"shallow"
 ]
 
 # Compile regular expressions (case-insensitive, \b denotes word boundaries)
