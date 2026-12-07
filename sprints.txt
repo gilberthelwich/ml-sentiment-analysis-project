@@ -66,3 +66,21 @@ W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do dzia
 
 Blokuje nas: ---
 Zobowiązanie zespołu na następny sprint: Wstępny szkielet działającej aplikacji.
+
+
+=== Sprint 01122026–07122026 ===
+Zobowiązanie z poprzedniego sprintu: Perceptron
+
+Dawid Ślusarczyk
+Zrobiłem: Brak wykonanych zobowiązań z poprzedniego sprintu. Zadania przechodzą na kolejny sprint. Poprawa baseline z uwagi na zmianę danych (angielska baza). System liczy, których słów jest w recenzji więcej, i według tego przypisuje etykietę. Przy remisie wybiera najczęstszą klasę. Listę piszemy, zanim zajrzymy do części testowej.
+W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do działającej aplikacji.
+
+Gilbert Helwich
+Zrobiłem: Brak wykonanych zobowiązań z poprzedniego sprintu. Zadania przechodzą na następny sprint
+W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do działającej aplikacji.
+
+Blokuje nas: ---
+Zobowiązanie zespołu na następny sprint: Wstępny szkielet działającej aplikacji.
+
+
+
