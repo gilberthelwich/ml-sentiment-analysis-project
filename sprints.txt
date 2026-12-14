@@ -83,4 +83,18 @@ Blokuje nas: ---
 Zobowiązanie zespołu na następny sprint: Wstępny szkielet działającej aplikacji.
 
 
+=== Sprint 08122026–14122026 ===
+Zobowiązanie z poprzedniego sprintu: Wstępny szkielet działającej aplikacji
+
+Dawid Ślusarczyk
+Zrobiłem: ---
+W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do działającej aplikacji.
+
+Gilbert Helwich
+Zrobiłem: ---
+W następnym tygodniu zrobię: praca wspólna z przeniesieniem prototypu do działającej aplikacji.
+
+Blokuje nas: ---
+Zobowiązanie zespołu na następny sprint: Wstępny szkielet działającej aplikacji.
+
 
