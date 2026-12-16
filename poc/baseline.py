@@ -1,5 +1,8 @@
 import re
 import pandas as pd
+# Tie-break: the validation set has only classes 0 and 2, balanced 50/50,
+# so a tie is resolved to a fixed class (positive).
+TIE_LABEL = 2
 
 # 1. Load the dataset (e.g., from 04_VALIDATION or 01_RAW/imdb)
 df = pd.read_csv("./data/04_VALIDATION/data.csv", encoding="utf-8-sig")
@@ -29,7 +32,7 @@ neg_pattern = re.compile(r"\b(?:" + "|".join(negative_words) + r")\b", re.IGNORE
 # 3. Function to analyze a single row/review (returns score and label: 0, 1, or 2)
 def analyze_sentiment(text):
     if not isinstance(text, str):
-        return 0, 1  # Missing or non-string text -> neutral (1)
+        return 0, TIE_LABEL  # Missing or non-string text -> tie-break label
     
     pos_count = len(pos_pattern.findall(text))
     neg_count = len(neg_pattern.findall(text))
@@ -40,7 +43,7 @@ def analyze_sentiment(text):
     elif score < 0:
         label = 0  # negative
     else:
-        label = 1  # neutral
+        label = TIE_LABEL  # score == 0 -> tie-break label
         
     return score, label
 
