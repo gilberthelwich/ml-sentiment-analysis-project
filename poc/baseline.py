@@ -64,5 +64,8 @@ if not labelled.empty:
     accuracy = (labelled["predicted_sentiment"] == labelled["sentiment"]).mean() * 100
     print(f"\nBaseline Accuracy on labelled set: {accuracy:.2f}%")
 
+    ties = (labelled["score"] == 0).sum()
+    print(f"Ties resolved to class {TIE_LABEL}: {ties} of {len(labelled)} ({ties / len(labelled) * 100:.1f}%)")
+
 # Save the results to a new CSV file
 # df.to_csv("./data/04_VALIDATION/data_scored.csv", index=False, encoding="utf-8-sig")
